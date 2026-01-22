@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact - BlueFlares</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</head>
+<body>
+  <header>
+    <h1><img src="../assets/img/logo.png" alt="BlueFlares Logo" style="width: 100px;"> <b>BlueFlares Digital Marketing</b></h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="packages.html">Service Packages</a></li>
+      <li><a href="showcase.html">Video Showcase</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html" class="current">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="contact-main">
+    <h2 class="contact-heading">Contact Us</h2>
+
+    <div class="contact-info">
+      <p><strong>Location:</strong> Detroit, Michigan</p>
+      <p><strong>Business Hours:</strong> Monday – Friday, 9am – 6pm</p>
+      <p><strong>Email:</strong> <a href="mailto:contact@blueflares.com">contact@blueflares.com</a></p>
+      <p><strong>Phone:</strong> (313) 555-1234</p>
+    </div>
+
+    <form class="contact-form" action="mailto:contact@blueflares.com" method="post" enctype="text/plain">
+      <fieldset class="mb-4">
+        <legend>Your Information</legend>
+
+        <!-- Bootstrap -->
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" id="name" name="name" class="form-control" required>
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" id="email" name="email" class="form-control" required>
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="mb-3">
+          <label for="phone" class="form-label">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="form-control">
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="mb-3">
+          <label for="details" class="form-label">Project Details</label>
+          <textarea id="details" name="details" rows="4" class="form-control"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+        <legend>Project Preferences</legend>
+        <label><input type="radio" name="preference" value="Business Website"> Business Website</label><br>
+        <label><input type="radio" name="preference" value="Portfolio Website"> Portfolio Website</label><br>
+        <label><input type="radio" name="preference" value="E-commerce Website"> E-commerce Website</label>
+      </fieldset>
+
+      <fieldset class="mb-4">
+        <legend>Additional Services</legend>
+        <label><input type="checkbox" name="service" value="Social Media Management"> Social Media Management</label><br>
+        <label><input type="checkbox" name="service" value="Branding & Identity"> Branding & Identity</label><br>
+        <label><input type="checkbox" name="service" value="SEO Optimization"> SEO Optimization</label>
+      </fieldset>
+
+      <!-- Bootstrap -->
+      <div class="mb-3">
+        <label for="urgency" class="form-label">How urgent is your project?</label>
+        <select id="urgency" name="urgency" class="form-select">
+          <option value="1 Week">1 Week</option>
+          <option value="2 Weeks">2 Weeks</option>
+          <option value="1 Month">1 Month</option>
+          <option value="Flexible">Flexible</option>
+        </select>
+      </div>
+
+      <!-- Bootstrap -->
+      <div class="form-buttons d-flex justify-content-center">
+        <button type="submit" class="btn btn-primary me-2">Submit Request</button>
+        <button type="reset" class="btn btn-secondary">Reset</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="mt-5">
+    <p>© 2025 BlueFlares Digital Marketing. All rights reserved.</p>
+  </footer>
+</body>
+</html>
