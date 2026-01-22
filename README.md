@@ -1,4 +1,4 @@
-# BlueFlares Digital Marketing Microsite
+# BlueFlares Digital Marketing Demo Site
 
 Demo site made to show and practice different coding ideas, using a simple multi-page layout. It uses HTML, Bootstrap, and custom CSS. It also includes images, a video, and a contact form.
 
